@@ -1,0 +1,69 @@
+@import "tailwindcss";
+@font-face {
+  font-family: font1;
+  src: url(../public/Lausanne-300.woff2);
+}
+@font-face {
+  font-family: font2;
+  src: url(../public/Lausanne-500.woff2);
+}
+body{
+  scrollbar-width: none;
+}
+.parentOfCrossBtn:hover .crossBtn{
+  background-color: #D3FD50;
+}
+.moveX{
+  animation-name: animationLink;
+  animation-duration: 10s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+.moveLink{
+  opacity: 0;
+  transition: all ease 0.3s;
+}
+.link:hover .moveLink{
+  opacity: 1;
+}
+@keyframes animationLink {
+  from{
+    transform: translateX(0);
+  }to{
+    transform: translateX(-100%);
+  }
+}
+.animationOnSection2{
+  animation-name: animationOnSection2;
+  animation-iteration-count: infinite;
+  animation-duration: 7s;
+  animation-timing-function: linear;
+}
+
+@keyframes animationOnSection2 {
+  from{
+    transform: translateX(0);
+  }to{
+    transform: translateX(-100%);
+  }
+}
+
+.imageBottomOfAgence{
+  transition: 0.3s;
+}
+.bottomDivOfAgence:hover .imageBottomOfAgence{
+  transform: scale(1.1);
+}
+
+.bottomDivOfAgence:hover .insidePhotoBottomTextOfAgence{
+  text-decoration: underline;
+}
+
+.btnFotterPage:hover{
+  color: #D3FD50;
+  border-color: #D3FD50;
+}
+
+.mainNavMenuBtn:hover .navMenuBtn{
+  background-color: black;
+}
